@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>spotify web player : music for everyone</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="spotify.css">
+    <link rel="icon" href="logo.png"> 
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    <div class="main">
+        <div class="sidebar">
+            <div class="nav">
+               <div class="nav-option" style="opacity:1">
+                <i class="fa-solid fa-house"></i>
+                <a href="#" >Home</a>
+               </div>
+                <div class="nav-option">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <a href="#">search</a>
+               </div>
+            </div>
+            <div class="library">
+                <div class="options">
+                 <div class="lib-option nav-option">
+                <img src="library_icon.png" >
+                <a href="#" >Your library</a>
+               </div> 
+               <div class="icons">
+                <button class="badge">Create<i class="fa-solid fa-plus" style="margin-left: 5px;"></i></button>
+                <!-- <i class="fa-solid fa-arrow-right-long"></i> -->
+               </div>  
+                </div>
+                
+                <div class="lib-box">
+                    <div class="box">
+                        <p class="box-p1">Create your fisrt playlist</p>
+                        <p class="box-p2">It's easy , we'll help you</p>
+                        <button class="badge">Create playlist</button>
+                    </div>
+                    <div class="box">
+                        <p class="box-p1">Let's find some peodcast to follow</p>
+                        <p class="box-p2">We'll keep you update on new episode</p>
+                        <button class="badge">Browse padcasts</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="main-content">
+            <div class="sticky-nav">
+                <div class="sticky-nav-icons">
+            <img src="backward_icon.png">
+            <img src="forward_icon.png" class="hide">
+                </div>
+            <div class="sticky-nav-options">
+            <button class="badge nav-item hide">Explore premium</button>
+            <button class="badge nav-item dark-badge"><i class="fa-solid fa-circle-down" style="margin-right: 5px;"></i>Install app</button>
+            <button class="badge nav-item">Login</button>
+            </div>
+            
+            <!-- <i class="fa-solid fa-user"></i> -->
+        </div>
+        
+        
+            <h2>Recently played</h2>
+            <div class="card-container">
+            <div class="card">
+            <img src="card1img.jpeg" class="card-img">
+            <p class="card-title">Top 50 - Global</p>
+            <p class="card-info">your daily update of the most played tracks right...</p>
+                </div>
+            </div>
+
+            <h2>Trending now near you</h2>
+            <div class="card-container">
+            <div class="card">
+            <img src="card2img.jpeg" class="card-img">
+            <p class="card-title">mahiye jinna sohna</p>
+            <p class="card-info">romantic sonng Darshan ravial lyrics youngveer...</p>
+                </div>
+                <div class="card">
+            <img src="card3img.jpeg" class="card-img">
+            <p class="card-title">Mere Pass Tum ho</p>
+            <p class="card-info">silent ocean Lofi mix - 1 song...</p>
+                </div>
+                <div class="card">
+            <img src="card4img.jpeg" class="card-img">
+            <p class="card-title">Naa reddy</p>
+            <p class="card-info">ALter Ego movie name Leo - Hero:vijay thalapathi...</p>
+                </div>
+                </div>
+            
+           
+
+           <h2>Featured charts</h2>
+            <div class="card-container">
+            <div class="card">
+            <img src="card5img.jpeg" class="card-img">
+            <p class="card-title">Top songs Global</p>
+            <p class="card-info">Weekly music charts</p>
+                </div>
+                <div class="card">
+            <img src="card6img.jpeg" class="card-img">
+            <p class="card-title">Top songs India</p>
+            <p class="card-info">Weekly Music charts</p>
+                </div>
+                <div class="card">
+            <img src="card1img.jpeg" class="card-img">
+            <p class="card-title">Top 50 - Global</p>
+            <p class="card-info">your daily update of the most played tracks right...</p>
+                </div>
+            </div>
+            <div class="footer">
+                <div class="line">
+
+                </div>
+            </div>
+        </div>
+        <div class="music-player">
+            <div class="albums">
+                <img src="forest.jpg" CLASS="forest">
+                <div class="song-info"><div class="footer-title">Daylight <i class="fa-duotone fa-regular fa-heart"></i> </div>
+             <div class="footer-title h">David kushner 
+            </div>
+            </div>
+            </div>
+            <div class="player">
+                <div class="player-controls">
+                    <img src="player_icon1.png" class="player-control-icon">
+                    <img src="player_icon2.png" class="player-control-icon">
+                    <img src="player_icon3.png" class="player-control-icon" style="opacity:1; height:2rem;">
+                    <img src="player_icon4.png" class="player-control-icon">
+                    <img src="player_icon5.png" class="player-control-icon">
+                </div>
+                <div class="playback-bar">
+
+                    <span class="curr-time">00:00</span>
+                    <input type="range" min="0" max="100" class="progress-bar" step="1">
+                    <span class="tot-time">3:33</span>
+                </div>
+            </div>
+            <div class="controls">
+                <button class="badge shift">Sign up for free</button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
